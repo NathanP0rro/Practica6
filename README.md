@@ -8,7 +8,7 @@
 
 ## 2. Optimización del Asset
 
-| **Malla optimizada (LOD0)** | 10.000 tris [ej. 2048x2048]` 
+| **Malla optimizada (LOD0)** | 10.000 tris  
 
 
 
